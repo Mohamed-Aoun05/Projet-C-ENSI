@@ -1,0 +1,6 @@
+seuil_min=18.00
+seuil_max=26.00
+intervalle_mesure=1
+ecart_niveau2=3.00
+ecart_niveau3=6.00
+nb_consecutif=3

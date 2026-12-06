@@ -1,0 +1,279 @@
+[2026-12-05 00:01:17] Temp=30.00 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:01:18] Temp=30.00 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:01:19] Temp=30.00 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:01:20] Temp=30.00 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=4 | Action=VENTILATION ON
+[2026-12-05 00:01:21] Temp=30.00 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=5 | Action=VENTILATION ON
+[2026-12-05 00:01:22] Temp=30.00 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=6 | Action=VENTILATION ON
+[2026-12-05 00:01:23] Temp=30.00 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=7 | Action=VENTILATION ON
+[2026-12-05 00:01:24] Temp=29.29 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=8 | Action=VENTILATION ON
+[2026-12-05 00:01:25] Temp=20.09 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:26] Temp=20.40 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:27] Temp=18.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:28] Temp=17.75 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:01:29] Temp=18.28 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:30] Temp=16.91 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:01:31] Temp=23.91 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:32] Temp=24.12 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:33] Temp=22.82 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:34] Temp=22.13 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:35] Temp=21.87 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:36] Temp=20.52 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:37] Temp=19.28 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:38] Temp=26.95 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:01:39] Temp=18.60 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:40] Temp=19.97 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:41] Temp=20.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:42] Temp=19.76 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:43] Temp=18.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:44] Temp=18.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:45] Temp=16.86 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:01:46] Temp=19.15 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:47] Temp=19.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:48] Temp=19.39 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:49] Temp=20.05 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:50] Temp=19.06 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:51] Temp=17.84 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:01:52] Temp=19.67 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:54] Temp=20.07 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:54] Temp=21.43 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:55] Temp=20.62 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:56] Temp=20.52 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:57] Temp=19.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:58] Temp=18.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:01:59] Temp=18.96 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:00] Temp=19.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:01] Temp=20.94 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:02] Temp=20.56 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:03] Temp=19.87 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:04] Temp=21.13 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:05] Temp=21.41 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:06] Temp=20.43 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:07] Temp=20.69 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:08] Temp=19.83 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:09] Temp=25.37 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:10] Temp=25.00 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:11] Temp=33.14 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:02:12] Temp=32.48 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:02:13] Temp=30.68 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:02:14] Temp=30.15 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=4 | Action=VENTILATION ON
+[2026-12-05 00:02:15] Temp=28.13 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=5 | Action=VENTILATION ON
+[2026-12-05 00:02:16] Temp=26.88 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=6 | Action=VENTILATION ON
+[2026-12-05 00:02:17] Temp=24.65 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:18] Temp=24.00 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:19] Temp=22.66 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:20] Temp=22.73 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:21] Temp=23.06 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:22] Temp=23.05 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:23] Temp=22.56 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:24] Temp=15.52 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:02:25] Temp=24.11 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:26] Temp=24.94 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:02:27] Temp=25.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:06] Temp=20.59 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:07] Temp=20.82 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:08] Temp=19.79 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:09] Temp=19.40 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:10] Temp=19.37 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:11] Temp=19.77 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:12] Temp=21.00 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:13] Temp=20.26 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:14] Temp=20.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:15] Temp=20.00 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:16] Temp=19.41 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:17] Temp=20.66 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:18] Temp=26.35 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:03:19] Temp=25.46 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:20] Temp=24.08 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:21] Temp=23.80 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:22] Temp=23.63 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:23] Temp=22.47 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:24] Temp=22.75 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:25] Temp=22.09 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:26] Temp=23.29 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:27] Temp=24.63 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:28] Temp=24.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:29] Temp=24.92 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:30] Temp=26.28 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:03:31] Temp=23.83 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:32] Temp=23.68 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:33] Temp=22.39 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:34] Temp=15.95 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:03:35] Temp=16.46 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:03:36] Temp=17.61 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=CHAUFFAGE ON
+[2026-12-05 00:03:37] Temp=20.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:38] Temp=12.41 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:03:39] Temp=15.37 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:03:40] Temp=23.05 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:41] Temp=23.68 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:42] Temp=22.52 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:43] Temp=23.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:44] Temp=22.51 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:45] Temp=23.70 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:46] Temp=22.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:47] Temp=23.62 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:48] Temp=23.62 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:49] Temp=24.11 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:50] Temp=22.94 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:51] Temp=22.04 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:52] Temp=21.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:03:53] Temp=20.95 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:12] Temp=20.73 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:13] Temp=21.77 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:14] Temp=15.24 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:15] Temp=17.28 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:16] Temp=17.59 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:17] Temp=20.24 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:18] Temp=20.45 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:19] Temp=19.60 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:20] Temp=18.88 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:21] Temp=18.75 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:22] Temp=19.19 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:23] Temp=20.22 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:24] Temp=20.21 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:25] Temp=12.00 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:26] Temp=14.93 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:27] Temp=23.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:28] Temp=23.06 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:29] Temp=23.53 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:30] Temp=23.23 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:31] Temp=24.54 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:32] Temp=16.12 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:33] Temp=16.16 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:34] Temp=18.65 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:35] Temp=18.66 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:36] Temp=20.16 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:37] Temp=21.27 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:38] Temp=21.84 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:39] Temp=21.16 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:40] Temp=22.20 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:41] Temp=23.26 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:42] Temp=24.70 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:43] Temp=24.61 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:44] Temp=24.65 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:45] Temp=23.72 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:46] Temp=24.36 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:47] Temp=18.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:48] Temp=17.85 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:49] Temp=19.93 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:50] Temp=18.53 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:51] Temp=19.42 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:52] Temp=18.39 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:53] Temp=19.39 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:54] Temp=20.01 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:55] Temp=18.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:56] Temp=17.65 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:09:57] Temp=19.03 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:58] Temp=19.64 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:09:59] Temp=19.61 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:00] Temp=18.71 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:01] Temp=10.35 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:02] Temp=11.12 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:03] Temp=5.88 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=3 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:04] Temp=8.48 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=4 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:05] Temp=8.70 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=5 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:06] Temp=8.91 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=6 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:07] Temp=11.76 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=7 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:08] Temp=13.29 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=8 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:09] Temp=15.02 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=9 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:10] Temp=15.03 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=10 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:11] Temp=17.40 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=11 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:12] Temp=18.47 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:13] Temp=19.96 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:14] Temp=20.22 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:15] Temp=18.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:16] Temp=20.04 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:17] Temp=18.99 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:18] Temp=19.62 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:19] Temp=20.31 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:20] Temp=21.40 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:21] Temp=21.78 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:22] Temp=22.59 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:23] Temp=31.02 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:10:24] Temp=30.40 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:10:25] Temp=28.41 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:10:26] Temp=27.63 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=4 | Action=VENTILATION ON
+[2026-12-05 00:10:27] Temp=27.48 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=5 | Action=VENTILATION ON
+[2026-12-05 00:10:28] Temp=26.30 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=6 | Action=VENTILATION ON
+[2026-12-05 00:10:29] Temp=26.26 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=7 | Action=VENTILATION ON
+[2026-12-05 00:10:30] Temp=25.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:31] Temp=25.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:32] Temp=26.25 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:10:33] Temp=23.78 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:34] Temp=23.03 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:35] Temp=22.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:36] Temp=21.92 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:37] Temp=21.41 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:38] Temp=20.11 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:39] Temp=20.07 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:40] Temp=13.63 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:41] Temp=15.28 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:42] Temp=17.50 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:43] Temp=18.94 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:44] Temp=19.66 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:45] Temp=20.81 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:46] Temp=19.90 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:47] Temp=19.67 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:48] Temp=18.31 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:49] Temp=17.70 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:10:50] Temp=20.44 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:51] Temp=19.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:52] Temp=25.15 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:53] Temp=26.47 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:10:54] Temp=26.27 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:10:55] Temp=26.01 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:10:56] Temp=23.50 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:57] Temp=23.71 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:58] Temp=23.66 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:10:59] Temp=23.72 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:03] Temp=23.32 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:04] Temp=30.96 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:11:05] Temp=28.58 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:11:06] Temp=28.03 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:11:07] Temp=19.26 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:08] Temp=18.30 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:09] Temp=18.55 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:10] Temp=17.11 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-05 00:11:11] Temp=24.68 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:12] Temp=25.83 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-05 00:11:13] Temp=32.87 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-05 00:11:14] Temp=30.78 C | Niveau confirme=0 | Niveau brut=2 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-05 00:11:15] Temp=30.53 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=3 | Action=VENTILATION ON
+[2026-12-05 00:11:16] Temp=29.53 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=4 | Action=VENTILATION ON
+[2026-12-05 00:11:17] Temp=26.60 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=5 | Action=VENTILATION ON
+[2026-12-06 14:37:32] Temp=22.39 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:33] Temp=22.00 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:34] Temp=20.88 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:35] Temp=21.21 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:36] Temp=22.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:37] Temp=22.60 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:38] Temp=23.32 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:39] Temp=16.22 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:40] Temp=18.28 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:41] Temp=19.38 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:42] Temp=18.30 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:43] Temp=18.32 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:44] Temp=17.61 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:45] Temp=18.05 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:46] Temp=17.90 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:47] Temp=19.10 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:48] Temp=17.96 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:49] Temp=18.35 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:50] Temp=17.84 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:51] Temp=20.14 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:52] Temp=19.70 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:53] Temp=20.23 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:54] Temp=18.88 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:55] Temp=18.71 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:37:56] Temp=26.46 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=1 | Action=VENTILATION ON
+[2026-12-06 14:37:57] Temp=26.32 C | Niveau confirme=0 | Niveau brut=1 | Consecutifs=2 | Action=VENTILATION ON
+[2026-12-06 14:37:58] Temp=17.69 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=3 | Action=CHAUFFAGE ON
+[2026-12-06 14:37:59] Temp=11.85 C | Niveau confirme=3 | Niveau brut=3 | Consecutifs=4 | Action=CHAUFFAGE ON
+[2026-12-06 14:38:00] Temp=14.24 C | Niveau confirme=2 | Niveau brut=2 | Consecutifs=5 | Action=CHAUFFAGE ON
+[2026-12-06 14:38:01] Temp=16.52 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=6 | Action=CHAUFFAGE ON
+[2026-12-06 14:38:02] Temp=17.15 C | Niveau confirme=1 | Niveau brut=1 | Consecutifs=7 | Action=CHAUFFAGE ON
+[2026-12-06 14:38:03] Temp=19.31 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:38:04] Temp=19.91 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:38:05] Temp=20.80 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:38:06] Temp=20.92 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:38:07] Temp=20.26 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
+[2026-12-06 14:38:08] Temp=21.09 C | Niveau confirme=0 | Niveau brut=0 | Consecutifs=0 | Action=AUCUNE
