@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Projet-C-ENSI" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Console">
+				<Option output="bin/controleur" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/console/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+			</Target>
+			<Target title="GUI">
+				<Option output="bin/controleur_gui" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/gui/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Linker>
+					<Add library="gdi32" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add directory="include" />
+		</Compiler>
+		<Unit filename="include/capteur.h" />
+		<Unit filename="include/config.h" />
+		<Unit filename="include/controleur.h" />
+		<Unit filename="include/decision.h" />
+		<Unit filename="include/journal.h" />
+		<Unit filename="include/saisie.h" />
+		<Unit filename="include/stats.h" />
+		<Unit filename="src/capteur.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/controleur.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/decision.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/journal.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/stats.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/saisie.c">
+			<Option compilerVar="CC" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/main.c">
+			<Option compilerVar="CC" />
+			<Option target="Console" />
+		</Unit>
+		<Unit filename="src/gui.c">
+			<Option compilerVar="CC" />
+			<Option target="GUI" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
