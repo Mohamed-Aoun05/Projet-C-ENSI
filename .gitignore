@@ -1,3 +1,11 @@
-*.o
+# Executables compiles
+controleur
 *.exe
-gui.c
+*.o
+
+# Fichiers generes a l'execution
+data/journal.txt
+data/rapport_journalier.txt
+
+# Sauvegarde de l'ancien code
+ancien/

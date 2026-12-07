@@ -1,0 +1,67 @@
+# depslib dependency file v1.0
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\capteur.c
+	<stdlib.h>
+	"capteur.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\capteur.h
+	"decision.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\decision.h
+	"config.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\config.h
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\config.c
+	<stdio.h>
+	<string.h>
+	"config.h"
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\controleur.c
+	"controleur.h"
+	"capteur.h"
+	"journal.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\controleur.h
+	"config.h"
+	"decision.h"
+	"stats.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\stats.h
+	<stdio.h>
+	"config.h"
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\journal.h
+	<stddef.h>
+	"decision.h"
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\decision.c
+	"decision.h"
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\journal.c
+	<stdio.h>
+	<time.h>
+	"journal.h"
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"config.h"
+	"controleur.h"
+	"journal.h"
+	"saisie.h"
+	"stats.h"
+	<windows.h>
+	<unistd.h>
+
+1796578400 c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\include\saisie.h
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\saisie.c
+	<stdio.h>
+	"saisie.h"
+
+1796578400 source:c:\users\mohamed\downloads\projet-c-ensi\projet-c-ensi\src\stats.c
+	<string.h>
+	"stats.h"
+	"journal.h"
+

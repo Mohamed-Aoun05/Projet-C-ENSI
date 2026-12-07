@@ -1,15 +1,17 @@
 /*
- * Interface graphique SIMPLE du Controleur de Temperature.
- * Utilise seulement des controles standards (texte, boutons, listes).
- * Toute la logique est reprise de main.c.
- *
- * Compilation :  gcc -o controleur_gui.exe gui_simple.c -mwindows -lgdi32
- * (compiler uniquement gui_simple.c, il inclut main.c lui-meme)
+ * gui.c - Interface GRAPHIQUE (Windows) du Controleur de Temperature.
+ * Uniquement l'affichage : la logique est dans les modules (controleur.c).
+ * Compilation : make gui   (necessite mingw-w64)
  */
-
-#define GUI_MODE
-#include "main.c"
 #include <windows.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+#include "config.h"
+#include "controleur.h"
+#include "journal.h"
+#include "stats.h"
 
 #define ID_SAVE   110
 #define ID_START  111
@@ -19,8 +21,7 @@
 
 static Config cfg;
 static Stats stats;
-static Actionneur act = ACT_AUCUN;
-static float temp;
+static EtatControleur etat;
 static int running = 0;
 
 static HWND hwnd_main, btn_start, chk_fixe, ed_fixe;
@@ -78,46 +79,30 @@ static void maj_stats(void)
     SetWindowTextA(lbl_stats, b);
 }
 
-/* Une mesure : meme logique que la fonction simuler() de main.c */
+/* Une mesure : toute la logique est dans etape_mesure() (controleur.c) */
 static void faire_mesure(void)
 {
     static const char *etats[4] = { "Normal", "AVERTISSEMENT (niveau 1)",
                                     "ALERTE MODEREE (niveau 2)", "ALERTE CRITIQUE (niveau 3)" };
     char b[128], heure[16];
-    int brut, confirme;
     int fixe = (SendMessageA(chk_fixe, BM_GETCHECK, 0, 0) == BST_CHECKED);
-    float valeur_fixe = fixe ? lire_champ(ed_fixe) : 0.0f;
+    Mesure m = etape_mesure(&etat, &cfg, &stats, fixe, fixe ? lire_champ(ed_fixe) : 0.0f);
 
-    temp = capteur_lire(temp, act, fixe, valeur_fixe);   /* capteur */
-    brut = niveau_brut(&cfg, temp);                      /* comparaison aux seuils */
-
-    if (brut > 0) stats.consecutifs++;                   /* alertes consecutives */
-    else          stats.consecutifs = 0;
-
-    if (brut == 3)                                                confirme = 3;
-    else if (brut > 0 && stats.consecutifs >= cfg.nb_consecutif)  confirme = brut;
-    else                                                          confirme = 0;
-
-    act = decider_actionneur(&cfg, temp);                /* chauffage / ventilation */
-    journaliser(temp, confirme, brut, stats.consecutifs, act);
-    stats_ajouter(&stats, temp, confirme, cfg.intervalle_mesure);
-
-    /* Affichage */
-    snprintf(b, sizeof b, "Temperature : %.1f C", temp);
+    snprintf(b, sizeof b, "Temperature : %.1f C", m.temp);
     SetWindowTextA(lbl_temp, b);
 
-    if (confirme > 0)    snprintf(b, sizeof b, "Etat : %s", etats[confirme]);
-    else if (brut > 0)   snprintf(b, sizeof b, "Etat : hors seuil (observation %d/%d)",
-                                  stats.consecutifs, cfg.nb_consecutif);
+    if (m.confirme > 0)  snprintf(b, sizeof b, "Etat : %s", etats[m.confirme]);
+    else if (m.brut > 0) snprintf(b, sizeof b, "Etat : hors seuil (observation %d/%d)",
+                                  m.consecutifs, cfg.nb_consecutif);
     else                 snprintf(b, sizeof b, "Etat : %s", etats[0]);
     SetWindowTextA(lbl_etat, b);
 
-    snprintf(b, sizeof b, "Actionneur : %s", nom_actionneur(act));
+    snprintf(b, sizeof b, "Actionneur : %s", nom_actionneur(m.act));
     SetWindowTextA(lbl_act, b);
 
     horodatage(heure, sizeof heure, "%H:%M:%S");
-    snprintf(b, sizeof b, "%s   %.1f C   niveau %d", heure, temp, confirme);
-    SendMessageA(lst, LB_INSERTSTRING, 0, (LPARAM)b);   /* ajoute en haut de la liste */
+    snprintf(b, sizeof b, "%s   %.1f C   niveau %d", heure, m.temp, m.confirme);
+    SendMessageA(lst, LB_INSERTSTRING, 0, (LPARAM)b);   /* ajoute en haut */
     if (SendMessageA(lst, LB_GETCOUNT, 0, 0) > 100)
         SendMessageA(lst, LB_DELETESTRING, 100, 0);
 
@@ -127,7 +112,7 @@ static void faire_mesure(void)
 static void demarrer_arreter(void)
 {
     if (!running) {
-        if (stats.nb_mesures == 0) temp = (cfg.seuil_min + cfg.seuil_max) / 2.0f;
+        if (stats.nb_mesures == 0) controleur_init(&etat, &cfg);
         running = 1;
         SetTimer(hwnd_main, ID_TIMER, (UINT)cfg.intervalle_mesure * 1000, NULL);
         SetWindowTextA(btn_start, "Arreter");
@@ -204,7 +189,7 @@ static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l)
         if (LOWORD(w) == ID_START) demarrer_arreter();
         if (LOWORD(w) == ID_REPORT) {
             generer_rapport(&stats, &cfg);
-            MessageBoxA(h, "Rapport genere dans rapport_journalier.txt",
+            MessageBoxA(h, "Rapport genere dans " FICHIER_RAPPORT,
                         "Rapport", MB_ICONINFORMATION);
         }
         return 0;
